@@ -1,0 +1,12 @@
+<!-- Workspace-specific instructions for Copilot agents. See https://aka.ms/vscode-instructions-docs for details. -->
+- [ ] Project uses Python in a VS Code dev container.
+- [ ] All code should be compatible with Python 3.11+.
+- [ ] Use requirements.txt for dependencies.
+- [ ] Dev container setup is in .devcontainer/ (see Dockerfile, devcontainer.json).
+- [ ] Main entry point: src/main.py (create if missing).
+- [ ] Use pytest for tests (put in tests/).
+- [ ] Use src/ for all source code.
+- [ ] Update README.md with any new commands or workflows.
+- [ ] Use VS Code tasks for build/run if needed.
+- [ ] Keep all configuration files up to date.
+- [ ] Document any non-standard patterns in this file.
